@@ -15,7 +15,7 @@ apt-get install frei0r-plugins      // 1.1.22git20091109-1.1 minimalistic plugin
 apt-get install frei0r-plugins-dev  // 1.1.22git20091109-1.1 minimalistic plugin API for video effects, header files
 ```
 
-In order to add mp3 encoding functionalities in libav, will be also required libmp3lame downloadable from http://lame.sourceforge.net/ just download packages for the specific environment and install it or install from source code as for the following commands:
+In order to add mp3 encoding functionality in libav, will be also required libmp3lame downloadable from http://lame.sourceforge.net/ just download packages for the specific environment and install it or install from source code as for the following commands:
 
 ```
 wget http://netcologne.dl.sourceforge.net/project/lame/lame/3.99/lame-3.99.5.tar.gz
@@ -26,7 +26,7 @@ make
 sudo make install
 ```
 
-**LibAV** - *http://libav.org/*
+**Libav** - *http://libav.org/*
 
 Current version of libav++ has been tested on libav branch 0.8b2.
 
@@ -36,7 +36,7 @@ cd libav
 git checkout v0.8b2
 ```
 
-With the following we will configure LibAV under LGPL license, using GLP license will impact
+With the following we will configure Libav under LGPL license, using GPL license will impact
 also on libav++, so take care of license you want to use.
 
 ```
