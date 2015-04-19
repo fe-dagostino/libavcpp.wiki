@@ -1,7 +1,7 @@
 In the following operation we are supposing to work with Linux Debian based distribution
 
 Other dependencies
-
+```
 apt-get install build-essential
 apt-get install doxygen
 apt-get install make cmake cmake-gui
@@ -13,8 +13,9 @@ apt-get install libpng12-dev
 apt-get install zlib1g-dev
 apt-get install frei0r-plugins      // 1.1.22git20091109-1.1 minimalistic plugin API for video effects, plugins collection
 apt-get install frei0r-plugins-dev  // 1.1.22git20091109-1.1 minimalistic plugin API for video effects, header files
+```
 
-In order to complete build libav it also required libmp3lame downloadable from http://lame.sourceforge.net/ just download packeges for the specific environment and install it.
+In order to add mp3 encoding functionalities in libav, will be also required libmp3lame downloadable from http://lame.sourceforge.net/ just download packages for the specific environment and install it or install from source code as for the following commands:
 
 ```
 wget http://netcologne.dl.sourceforge.net/project/lame/lame/3.99/lame-3.99.5.tar.gz
