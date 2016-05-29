@@ -13,6 +13,7 @@ apt-get install libpng12-dev
 apt-get install zlib1g-dev
 apt-get install frei0r-plugins      // 1.1.22git20091109-1.1 minimalistic plugin API for video effects, plugins collection
 apt-get install frei0r-plugins-dev  // 1.1.22git20091109-1.1 minimalistic plugin API for video effects, header files
+apt-get install freeglut3-dev       // required for ogl_cube example
 ```
 
 In order to add mp3 encoding functionality in libav, will be also required libmp3lame downloadable from http://lame.sourceforge.net/ just download packages for the specific environment and install it or install from source code as for the following commands:
