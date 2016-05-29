@@ -33,7 +33,7 @@ Current version of libav++ has been tested on libav branch 0.8b2.
 ```
 git clone git://git.libav.org/libav.git
 cd libav
-git checkout v11.3
+git checkout v11.7
 ```
 
 With the following we will configure Libav under LGPL license, using GPL license will impact
