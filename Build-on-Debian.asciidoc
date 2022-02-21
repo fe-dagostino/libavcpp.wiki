@@ -19,9 +19,9 @@ apt-get install freeglut3-dev       // required for ogl_cube example
 In order to add mp3 encoding functionality in libav, will be also required libmp3lame downloadable from http://lame.sourceforge.net/ just download packages for the specific environment and install it or install from source code as for the following commands:
 
 ```
-wget http://netcologne.dl.sourceforge.net/project/lame/lame/3.99/lame-3.99.5.tar.gz
-tar zxvf lame-3.99.5.tar.gz
-cd lame-3.99.5/
+wget https://altushost-swe.dl.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz
+tar zxvf lame-3.100.tar.gz
+cd lame-3.100/
 ./configure
 make
 sudo make install
