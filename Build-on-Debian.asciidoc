@@ -29,12 +29,12 @@ sudo make install
 
 **Libav** - *http://libav.org/*
 
-Current version of libav++ has been tested on libav branch 0.8b2.
+Current version of libav++ has been tested on libav branch 12.3.
 
 ```
 git clone git://git.libav.org/libav.git
 cd libav
-git checkout v11.7
+git checkout v12.3
 ```
 
 With the following we will configure Libav under LGPL license, using GPL license will impact
